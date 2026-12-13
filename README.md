@@ -1,0 +1,1 @@
+uv run fastapi dev src/mi_servicio/infrastructure/input/rest/entrypoint.py
